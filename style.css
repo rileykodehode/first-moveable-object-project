@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: blanchedalmond;
+  font-family: Comfortaa, Arial, Helvetica, sans-serif;
+}
+
+header {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  padding: 20px;
+}
+
+#game-cont {
+  border: solid 2px black;
+}
+
+#btn {
+  max-width: 150px;
+}
